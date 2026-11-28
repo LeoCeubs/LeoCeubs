@@ -1,6 +1,5 @@
-## Alô Alô 
+## Olá! Eu sou o Leonardo Victor 👋
 
-Olá! Eu sou o Leonardo Victor 👋
 Estudante de Ciência da Computação | Desenvolvedor em formação
 
 Atualmente curso Ciência da Computação e estou desenvolvendo minhas habilidades em programação, desenvolvimento de software e tecnologia.
