@@ -48,7 +48,13 @@ Atualmente, estou aprimorando meus conhecimentos em programação por meio de pr
 
 ### Projetos em destaque
 
-Confira meus repositórios para acompanhar meus projetos e minha evolução como desenvolvedor.
+
+**[BankSys 2.0](LINK_DO_REPOSITORIO)**
+Sistema bancário desenvolvido como projeto acadêmico, com foco em gerenciamento de contas e operações bancárias.
+
+**[Sistema de Controle de Gastos Pessoais](LINK_DO_REPOSITORIO)**
+Aplicação para gerenciamento e acompanhamento de gastos pessoais, com interface web, testes automatizados e ambiente Docker.
+
 
 ### Contato
 
