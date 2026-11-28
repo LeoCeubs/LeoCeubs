@@ -49,10 +49,10 @@ Atualmente, estou aprimorando meus conhecimentos em programação por meio de pr
 ### Projetos em destaque
 
 
-**[BankSys 2.0](LINK_DO_REPOSITORIO)**
+**[BankSys 2.0](https://github.com/LeoCeubs/Banksys2.0)**
 Sistema bancário desenvolvido como projeto acadêmico, com foco em gerenciamento de contas e operações bancárias.
 
-**[Sistema de Controle de Gastos Pessoais](LINK_DO_REPOSITORIO)**
+**[Sistema de Controle de Gastos Pessoais](https://github.com/LeoCeubs/sistema-controle-gastos-pessoais)**
 Aplicação para gerenciamento e acompanhamento de gastos pessoais, com interface web, testes automatizados e ambiente Docker.
 
 
