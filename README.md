@@ -1,7 +1,13 @@
 ## Alô Alô 
 
-- 🔭 Hoje trabalho atualmente em um Escritório de Contabilidade (auxiliar administrativo)
-- 🌱 Estou fazendo o curso de Ciência da Computação
+Olá! Eu sou o Leonardo Victor 👋
+Estudante de Ciência da Computação | Desenvolvedor em formação
+
+Atualmente curso Ciência da Computação e estou desenvolvendo minhas habilidades em programação, desenvolvimento de software e tecnologia.
+- 🎓 Graduando em Ciência da Computação.
+- 💻 Estudando desenvolvimento de software.
+- 🚀 Desenvolvendo projetos pessoais e acadêmicos.
+- 📚 Sempre buscando aprender novas tecnologias.
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
