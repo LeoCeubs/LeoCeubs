@@ -1,12 +1,63 @@
-## Olá! Eu sou o Leonardo Victor 👋
+# Leonardo Victor
 
-Estudante de Ciência da Computação | Desenvolvedor em formação
+### Estudante de Ciência da Computação | Desenvolvedor em formação
 
-Atualmente curso Ciência da Computação e estou desenvolvendo minhas habilidades em programação, desenvolvimento de software e tecnologia.
+Olá! Sou Leonardo Victor, estudante de Ciência da Computação, interessado em desenvolvimento de software e tecnologia.
+
+Atualmente, estou aprimorando meus conhecimentos em programação por meio de projetos acadêmicos, estudos e experiências práticas.
+
+### Sobre mim
+
 - 🎓 Graduando em Ciência da Computação.
-- 💻 Estudando desenvolvimento de software.
-- 🚀 Desenvolvendo projetos pessoais e acadêmicos.
-- 📚 Sempre buscando aprender novas tecnologias.
+- 💻 Desenvolvendo projetos pessoais e acadêmicos.
+- 📚 Estudando lógica de programação, desenvolvimento web e orientação a objetos.
+- 🎯 Buscando oportunidades para crescer profissionalmente na área de tecnologia.
+- 📍 Brasília, DF — Brasil.
+
+### Tecnologias e ferramentas
+
+**Linguagens e desenvolvimento**
+
+- JavaScript
+- Python
+- C#
+- HTML5
+- CSS3
+
+
+### Ferramentas e tecnologias
+
+**Desenvolvimento**
+- Visual Studio Code
+- Visual Studio
+- Git e GitHub
+
+**APIs e infraestrutura**
+- Docker
+- Swagger
+
+**Banco de dados**
+- MongoDB
+- Redis
+- Cassandra
+- Neo4j
+
+**Design**
+- Figma
+
+
+### Projetos em destaque
+
+Confira meus repositórios para acompanhar meus projetos e minha evolução como desenvolvedor.
+
+### Contato
+
+- GitHub: [@LeoCeubs](https://github.com/LeoCeubs)
+- email: leovictorlima123@gmail.com
+- email institucional: leonardo.victor@sempreceub.com
+---
+
+*Em constante aprendizado e desenvolvimento.*
 
 
 <p align="center">
